@@ -1,0 +1,33 @@
+export const SYMBOLS = [
+  { symbol: 'EUR/USD', name: 'اليورو / الدولار', type: 'forex' },
+  { symbol: 'GBP/USD', name: 'الجنيه / الدولار', type: 'forex' },
+  { symbol: 'USD/JPY', name: 'الدولار / الين', type: 'forex' },
+  { symbol: 'USD/CHF', name: 'الدولار / الفرنك', type: 'forex' },
+  { symbol: 'AUD/USD', name: 'الأسترالي / الدولار', type: 'forex' },
+  { symbol: 'NZD/USD', name: 'النيوزلندي / الدولار', type: 'forex' },
+  { symbol: 'USD/CAD', name: 'الدولار / الكندي', type: 'forex' },
+  { symbol: 'EUR/GBP', name: 'اليورو / الجنيه', type: 'forex' },
+  { symbol: 'EUR/JPY', name: 'اليورو / الين', type: 'forex' },
+  { symbol: 'EUR/CHF', name: 'اليورو / الفرنك', type: 'forex' },
+  { symbol: 'EUR/AUD', name: 'اليورو / الأسترالي', type: 'forex' },
+  { symbol: 'EUR/NZD', name: 'اليورو / النيوزلندي', type: 'forex' },
+  { symbol: 'EUR/CAD', name: 'اليورو / الكندي', type: 'forex' },
+  { symbol: 'GBP/JPY', name: 'الجنيه / الين', type: 'forex' },
+  { symbol: 'GBP/CHF', name: 'الجنيه / الفرنك', type: 'forex' },
+  { symbol: 'GBP/AUD', name: 'الجنيه / الأسترالي', type: 'forex' },
+  { symbol: 'GBP/NZD', name: 'الجنيه / النيوزلندي', type: 'forex' },
+  { symbol: 'GBP/CAD', name: 'الجنيه / الكندي', type: 'forex' },
+  { symbol: 'AUD/JPY', name: 'الأسترالي / الين', type: 'forex' },
+  { symbol: 'AUD/CHF', name: 'الأسترالي / الفرنك', type: 'forex' },
+  { symbol: 'AUD/NZD', name: 'الأسترالي / النيوزلندي', type: 'forex' },
+  { symbol: 'AUD/CAD', name: 'الأسترالي / الكندي', type: 'forex' },
+  { symbol: 'NZD/JPY', name: 'النيوزلندي / الين', type: 'forex' },
+  { symbol: 'NZD/CHF', name: 'النيوزلندي / الفرنك', type: 'forex' },
+  { symbol: 'NZD/CAD', name: 'النيوزلندي / الكندي', type: 'forex' },
+  { symbol: 'CAD/JPY', name: 'الكندي / الين', type: 'forex' },
+  { symbol: 'CAD/CHF', name: 'الكندي / الفرنك', type: 'forex' },
+  { symbol: 'CHF/JPY', name: 'الفرنك / الين', type: 'forex' },
+  { symbol: 'XAU/USD', name: 'الذهب / الدولار', type: 'metal' }
+];
+
+export const SIGNAL_LABELS = { BUY: 'شراء', SELL: 'بيع', WAIT: 'انتظار' };
